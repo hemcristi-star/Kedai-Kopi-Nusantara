@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Kedai Kopi Nusantara" />
+    <title>Kedai Kopi Nusantara | Beranda</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero" id="beranda">
+      <div class="hero-inner">
+        <p class="eyebrow">Hangat • Lokal • Berkualitas</p>
+        <h1>Kedai Kopi Nusantara</h1>
+        <p>
+          Kopi pilihan, minuman istimewa, dan suasana hangat untuk menemani
+          setiap cerita.
+        </p>
+        <a class="btn btn-gold" href="produk.html#produk">Jelajahi Menu ↓</a>
+      </div> 
+
+    <main>
+        <meta charset="UTF-8" />
+        <title>Struk Pembelian</title>
+
+        <style>
+          body {
+            font-family: Arial;
+            background: #eee;
+            display: flex;
+            justify-content: center;
+            padding: 30px;
+          }
+
+          .struk {
+            background: white;
+            width: 300px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 0 10px #ccc;
+          }
+
+          h2 {
+            margin-bottom: 5px;
+          }
+
+          .produk {
+            display: flex;
+            justify-content: space-between;
+            margin: 10px 0;
+          }
+
+          button {
+            background: green;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+          }
+
+          @media print {
+            button {
+              display: none;
+            }
+          }
+        </style>
+      </head>
+
+      <body>
+        <div class="struk">
+          <h2>KEDAI KOPI NUSANTARA</h2>
+          <p>Struk Pembelian</p>
+
+          <hr />
+
+          <p>Tanggal: 20-11-2026</p>
+          <p>No. Transaksi: TRX001</p>
+
+          <hr />
+
+          <div class="produk">
+            <span>Kopi Susu (2)</span>
+            <span>Rp30.000</span>
+          </div>
+
+          <div class="produk">
+            <span>Thai Tea (1)</span>
+            <span>Rp15.000</span>
+          </div>
+
+          <hr />
+
+          <div class="produk">
+            <b>Total</b>
+            <b>Rp45.000</b>
+          </div>
+
+          <div class="produk">
+            <span>Bayar</span>
+            <span>Rp50.000</span>
+          </div>
+
+          <div class="produk">
+            <span>Kembalian</span>
+            <span>Rp5.000</span>
+          </div>
+
+          <hr />
+
+          <p>Terima Kasih Telah Berkunjung!</p>
+
+          <button onclick="window.print()">Cetak Struk</button>
+        </div>
+      </body>
+    </html>
+  </body>
+</html>

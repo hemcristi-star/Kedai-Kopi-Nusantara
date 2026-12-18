@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Kedai Kopi Nusantara" />
+    <title>Kedai Kopi Nusantara | Beranda</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero" id="beranda">
+      <div class="hero-inner">
+        <p class="eyebrow">Hangat • Lokal • Berkualitas</p>
+        <h1>Kedai Kopi Nusantara</h1>
+        <p>
+          Kopi pilihan, minuman istimewa, dan suasana hangat untuk menemani
+          setiap cerita.
+        </p>
+        <a class="btn btn-gold" href="produk.html#produk">Jelajahi Menu ↓</a>
+      </div>
+    </header>
+     
+    </style>
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="nav-inner">
+        <a class="brand" href="index.html">☕ KKN</a>
+        <div class="nav-links">
+          <a class="link" href="index.html">Beranda</a>
+          <a class="link" href="index.html#tentang">Tentang</a>
+          <a class="link" href="produk.html#produk">produk</a>
+          <a class="link" href="pemesanan.html#pemesanan">Pemesanan</a>
+          <a class="link" href="kontak.html#kontak">Kontak</a>
+          <a class="link" href="struk.html#struk">Struk</a>
+        </div>
+      </div>
+    </nav>
+    
+    <main>
+      <section class="section" id="pemesanan">
+        <div class="section-head">
+          <p class="eyebrow">Pesananmu</p>
+          <h2>Keranjang &amp; pemesanan</h2>
+          <p>
+            Periksa pesanan, lengkapi detail, lalu kirim melalui WhatsApp kedai.
+          </p>
+        </div>
+
+        <div class="order-layout">
+          <div class="cart-panel">
+            <h3>Keranjang belanja</h3>
+            <div id="cart-items">
+              <div class="cart-empty">
+                Keranjang masih kosong. Silakan pilih menu terlebih dahulu.
+              </div>
+            </div>
+            <div class="cart-total">
+              <span>Total pesanan</span>
+              <strong id="cart-total">Rp0</strong>
+            </div>
+            <button class="btn btn-soft" id="clear-cart" type="button">
+              Kosongkan keranjang
+            </button>
+          </div>
+
+          <form class="form-panel" id="order-form">
+            <h3>Detail pemesan</h3>
+
+            <div class="field">
+              <label for="nama">Nama lengkap</label>
+              <input
+                id="nama"
+                name="nama"
+                autocomplete="name"
+                placeholder="Nama kamu"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="telp">Nomor WhatsApp</label>
+              <input
+                id="telp"
+                name="telp"
+                type="tel"
+                autocomplete="tel"
+                placeholder="08xxxxxxxxxx"
+                required
+              />
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="tanggal">Tanggal pengambilan</label>
+                <input id="tanggal" name="tanggal" type="date" required />
+              </div>
+              <div class="field">
+                <label for="waktu">Waktu pengambilan</label>
+                <input id="waktu" name="waktu" type="time" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="catatan">Catatan tambahan (opsional)</label>
+              <textarea
+                id="catatan"
+                name="catatan"
+                placeholder="Contoh: tanpa sedotan..."
+              ></textarea>
+            </div>
+
+            <button class="btn" style="width: 100%" type="submit">
+              Kirim Pesanan via WhatsApp ↗
+            </button>
+
+            <p class="form-note">
+              WhatsApp akan terbuka dengan rincian pesanan. Pesanan diterima
+              setelah kamu menekan tombol Kirim di WhatsApp.
+            </p>
+
+            <div
+              class="toast"
+              id="order-result"
+              role="status"
+              aria-live="polite"
+            ></div>
+          </form>
+        </div>
+
+        <details class="history">
+          <summary>Riwayat pesanan di perangkat ini</summary>
+          <div id="saved-orders-list">
+            <p class="muted">Belum ada riwayat pesanan.</p>
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <footer>
+      <strong>Kedai Kopi Nusantara</strong>
+      <p>Meracik rasa, menyeduh cerita.</p>
+      <p>© <span id="year"></span> Kedai Kopi Nusantara</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
